@@ -618,6 +618,14 @@ footer.site p { margin: 0.35rem 0; }
 .journal-video-portrait {
   max-width: 26.25rem;
 }
+.journal-videos {
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--rule);
+}
+.journal-videos .sprinkle + .sprinkle {
+  margin-top: 2.5rem;
+}
 .sprinkle figcaption {
   margin-top: 0.45rem;
   font-size: 0.85rem;
@@ -654,6 +662,9 @@ footer.site p { margin: 0.35rem 0; }
   height: auto;
   margin: 0 0 0.75rem;
   border-radius: 2px;
+}
+.art-box-pano img {
+  max-width: 100%;
 }
 .art-grid {
   display: grid;
