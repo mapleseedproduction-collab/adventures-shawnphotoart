@@ -607,6 +607,17 @@ footer.site p { margin: 0.35rem 0; }
   height: auto;
   border: 1px solid var(--rule);
 }
+
+.sprinkle video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  background: #111;
+}
+.journal-video-portrait {
+  max-width: 26.25rem;
+}
 .sprinkle figcaption {
   margin-top: 0.45rem;
   font-size: 0.85rem;
